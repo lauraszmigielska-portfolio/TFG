@@ -1,6 +1,6 @@
 # Comparación de IAs generativas de imágenes
 
-Trabajo Fin de Grado de **Laura Szmigielska** · Grado en Sistemas de Información, ETSISI (Universidad Politécnica de Madrid) · Tutor: Agustín Yagüe · 2026
+Trabajo Fin de Grado de **Laura Szmigielska** · Grado en Sistemas de Información, ETSISI (Universidad Politécnica de Madrid) · Tutor: Agustín Yagüe · 2026 · **Calificación: 9/10**
 
 ¿Qué herramienta de IA conviene para crear imágenes, y cuánto influye cómo se escribe el prompt? Para responderlo lancé los mismos 9 prompts en 6 herramientas y pedí a 3 personas que puntuaran las 54 imágenes sin saber cuál había hecho cada una.
 
