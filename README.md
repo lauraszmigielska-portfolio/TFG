@@ -4,10 +4,6 @@ Trabajo Fin de Grado de **Laura Szmigielska** · Grado en Sistemas de Informaci�
 
 ¿Qué herramienta de IA conviene para crear imágenes, y cuánto influye cómo se escribe el prompt? Para responderlo lancé los mismos 9 prompts en 6 herramientas y pedí a 3 personas que puntuaran las 54 imágenes sin saber cuál había hecho cada una.
 
-![El mismo prompt avanzado de ilustración infantil en las seis herramientas](imagenes/mismo_prompt_seis_herramientas.jpg)
-
-*El mismo prompt (un zorro de cuento con bufanda roja) en las seis herramientas. Imágenes recortadas a cuadrado.*
-
 **[Leer la memoria completa (PDF, 80 páginas)](TFG_Laura_Szmigielska.pdf)** · **[Ver la presentación de la defensa](Presentacion_defensa.pdf)**
 
 ## Qué descubrí
@@ -25,8 +21,6 @@ Trabajo Fin de Grado de **Laura Szmigielska** · Grado en Sistemas de Informaci�
 | Adobe Firefly 3 | 4,22 | 4,15 | 3,33 | **3,82** | 15,2 s |
 | Stable Diffusion 3.5 | 3,85 | 3,78 | 3,33 | **3,60** | 15,4 s |
 | Flux.1 [schnell] | 3,48 | 3,41 | 3,33 | **3,24** | 9,6 s |
-
-![Puntuación según el nivel de detalle del prompt](imagenes/nivel_de_prompt.png)
 
 ## Cómo lo hice
 
